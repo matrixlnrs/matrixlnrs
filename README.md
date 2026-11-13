@@ -25,7 +25,7 @@ Built during a mobility semester abroad, worth 5 ECTS.
 **[apex](https://github.com/matrixlnrs/apex)** · C · STM32
 A device that measures how high you jump, without a camera or a GPS. It detects free fall on the
 accelerometer, times the flight with a 1 ms timer and derives the height from `h = g·t²/8`. A state
-machine wired across ADC, I²C, SPI and external interrupts on a NUCLEO-L152RE. Team of three.
+machine wired across ADC, I²C, SPI and external interrupts on a NUCLEO-L152RE. Two-person project.
 
 **[burger-quizbot](https://github.com/matrixlnrs/burger-quizbot)** · C · Make
 A terminal quiz game backed by three flat-file stores — users, questions, history — with score
