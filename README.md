@@ -1,7 +1,7 @@
 ## Mathis Lenorais
 
-Engineering student at **ISEN Toulon**. I build web applications end to end — React or Angular on the
-front, Flask or Node behind — and I got there through embedded C, which is still how I think about
+Engineering student at **ISEN Toulon**. I build web applications end to end. React or Angular on the
+front, Flask or Node behind, and I got there through embedded C, which is still how I think about
 structure and performance.
 
 I also run **ClereVisuals**, a video and photography practice, and I build the sites that go with it.
@@ -18,7 +18,7 @@ every WebP size and the sitemap from the originals. Written to be handed to a cl
 than to impress other developers.
 
 **[patterns-generator](https://github.com/matrixlnrs/patterns-generator)** · Python · Flask · JavaScript
-A web app that turns five parameters — sides, size, repetitions, rotation angle, color — into a
+A web app that turns five parameters: sides, size, repetitions, rotation angle, color into a
 geometric pattern, renders it server-side and keeps a browsable history of everything generated.
 Built during a mobility semester abroad, worth 5 ECTS.
 
@@ -28,7 +28,7 @@ accelerometer, times the flight with a 1 ms timer and derives the height from `h
 machine wired across ADC, I²C, SPI and external interrupts on a NUCLEO-L152RE. Two-person project.
 
 **[burger-quizbot](https://github.com/matrixlnrs/burger-quizbot)** · C · Make
-A terminal quiz game backed by three flat-file stores — users, questions, history — with score
+A terminal quiz game backed by three flat-file stores: users, questions, history with score
 tracking and an admin role. First-semester project, built in a pair.
 
 **[BeNeil.inc](https://github.com/matrixlnrs/BeNeil.inc)** · C · Make
@@ -48,5 +48,5 @@ rewrite without recompiling anything.
 
 ---
 
-Reachable at **mathis.lenorais@icloud.com** — or on Instagram at
+Reachable on Instagram at
 [@clerevisuals](https://instagram.com/clerevisuals).
